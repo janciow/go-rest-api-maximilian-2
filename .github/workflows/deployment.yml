@@ -1,6 +1,6 @@
 name: Deployment Workflow
 on:
-  push
+  [push, workflow_dispatch]
 jobs:
   test:
     runs-on: ubuntu-latest
